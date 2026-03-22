@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+pika
+python-dotenv
+httpx
+aio-pika
+cryptography

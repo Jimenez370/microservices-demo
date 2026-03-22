@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pika
+python-dotenv
+httpx
+aio-pika
